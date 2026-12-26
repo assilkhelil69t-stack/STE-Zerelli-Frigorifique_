@@ -1,0 +1,6 @@
+{
+  "name": "STE ZERELLI FRIGORIFIQUE",
+  "description": "Refrigeration and cooling equipment from STE ZERELLI FRIGORIFIQUE in Teboulba, Monastir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
